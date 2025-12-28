@@ -1,0 +1,145 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e6dfdf;
+}
+
+
+/* Header styles */
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;      
+    justify-content: center;  
+    gap: 20px;                
+    flex-wrap: wrap;          
+    background-color: #34485d;
+    color: white;
+    padding: 10px 20px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+header a {
+    color: #e6dfdf;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+header img {
+    height: 50px;
+    margin: 0;
+
+}
+
+h1 {
+    margin: 0;
+    padding: 0; 
+    color: #e6dfdf;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin-top: 10px;
+    justify-self: end;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: center;
+}
+
+nav li { 
+    display: inline-block;
+}
+
+/* Main content styles */
+
+main {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+main .content {
+    flex: 1 1 420px; /* Flex-grow, flex-shrink, flex-basis */
+    min-width: 260px;
+}
+
+h2 {
+    color: #283849;
+    padding: 20px;
+    text-align: center;
+}
+
+h3 {
+    color: #34485d;
+    padding: 10px 20px 0 20px;
+}
+
+p {
+    color: #322b2b;
+    line-height: 1.6;
+    padding: 0 20px 20px 20px;
+    font-family: cursive;
+}
+
+main img {
+    max-width: 320px;
+    width: auto;
+    flex: 0 0 auto;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+    margin-right: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+a {
+    color: #283849;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+main ul {
+    font-family: cursive;
+}
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px 0 0 0;
+    }
+
+    main {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    main img {
+        max-width: 100%;
+        width: 100%;
+        height: auto;
+        margin: 20px 0 0 0;
+    }
+}
